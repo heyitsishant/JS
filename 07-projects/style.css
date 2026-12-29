@@ -1,0 +1,23 @@
+.button{
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+    border: 5px solid black;
+    margin: 10px;
+}
+
+ #gray{
+    background-color:  gray;
+ }
+
+ #white{
+    background-color: white;
+ }
+
+ #blue{
+    background-color: blue;
+ }
+
+ #yellow{
+    background-color: yellow;
+ }
